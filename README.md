@@ -33,15 +33,12 @@ In [North Pole](https://github.com/Rakshak-D/NORTH-POLE), three AI elves debate 
   <a href="https://github.com/Rakshak-D/rag-pdf"><img src="assets/work-rag.svg" width="262" alt="RAG-PDF: multimodal PDF retrieval and evaluation" /></a>
   <a href="https://github.com/Rakshak-D/SEO-Sensei"><img src="assets/work-seo.svg" width="262" alt="SEO-Sensei: deterministic SEO checks with optional AI" /></a>
   <a href="https://github.com/Rakshak-D/AURA"><img src="assets/work-aura.svg" width="262" alt="AURA: self-hosted tasks, reminders and local AI" /></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/Rakshak-D/NORTH-POLE"><img src="assets/work-north-pole.svg" width="262" alt="North Pole — a gift debate between three AI elves, built with TypeScript and Next.js" /></a>
   <a href="https://github.com/Rakshak-D/CORTEX"><img src="assets/work-cortex.svg" width="262" alt="CORTEX — ad budget allocation with SQL and constrained optimization" /></a>
   <a href="https://github.com/Rakshak-D/Punctum"><img src="assets/work-punctum.svg" width="262" alt="Punctum — a Kotlin home-screen widget for GitHub activity on Android" /></a>
 </p>
 
-**[CORTEX](https://github.com/Rakshak-D/CORTEX)** · Ranked **1,411th** in [HackerRank Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-december26) in December 2026. The system recommends ad budgets under contract limits and checks the numbers independently.
+**[CORTEX](https://github.com/Rakshak-D/CORTEX)** · Ranked **1,411th out of 4,459** in [HackerRank Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-december26) in December 2026. The system recommends ad budgets under contract limits and checks the numbers independently.
 
 **[Punctum](https://github.com/Rakshak-D/Punctum/releases/latest)** · An Android widget that turns GitHub commits into a strip of punched paper. Each hole marks a three-hour window of activity.
 

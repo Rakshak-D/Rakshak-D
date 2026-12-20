@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hello-mobile.svg?v=2" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rakshak-D/Rakshak-D/76bdee275329870f2504480a32a0e73281badd19/assets/hello-mobile.svg" />
     <img src="assets/hello.svg" width="100%" alt="Hey, I'm Rakshak D — AI, machine learning and software." />
   </picture>
 </p>
@@ -19,7 +19,7 @@ I build **retrieval systems, AI agents, and Android tools**. I like making it ea
 In [North Pole](https://github.com/Rakshak-D/NORTH-POLE), three AI elves debate what to give someone on a budget. You can [play the debate](https://north-pole-gift-foundry.vercel.app/) and turn the result into a printable game.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/now-mobile.svg?v=2" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rakshak-D/Rakshak-D/76bdee275329870f2504480a32a0e73281badd19/assets/now-mobile.svg" />
   <img src="assets/now.svg" width="100%" alt="Now: building retrieval and evaluation pipelines, exploring local models with Ollama, shipping small tools that are enjoyable to use." />
 </picture>
 
@@ -51,7 +51,7 @@ In [North Pole](https://github.com/Rakshak-D/NORTH-POLE), three AI elves debate 
 ## Tools of the trade
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg?v=2" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Rakshak-D/Rakshak-D/76bdee275329870f2504480a32a0e73281badd19/assets/toolbox-mobile.svg" />
   <img src="assets/toolbox.svg" width="100%" alt="Languages: Python, JavaScript, TypeScript, C++, SQL. AI and LLMs: PyTorch, Hugging Face, LangChain, Ollama, OpenCLIP, scikit-learn. Retrieval and data: ChromaDB, FAISS, PyMuPDF, SQLite, NumPy, Pandas. Apps and tooling: FastAPI, Django, React, Docker, Git, pytest, GitHub Actions, n8n." />
 </picture>
 

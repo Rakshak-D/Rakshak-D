@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="48" viewBox="0 0 280 48" role="img" aria-labelledby="t">
+<title id="t">Deep-ML: Practice log</title>
+<style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}</style>
+<rect x="8" y="8" width="270" height="38" fill="#151A18"/>
+<rect x="2" y="2" width="270" height="38" fill="#CEF568"/>
+<rect x="2" y="2" width="138" height="38" fill="#151A18"/>
+<g transform="translate(14 11)" fill="none" stroke="#F7F5EE" stroke-width="2.2"><path d="M0 0V19H22M4 13L10 7L14 10L21 2"/><circle cx="21" cy="2" r="2" fill="#CEF568" stroke="none"/></g>
+<text x="50" y="26.5" font-size="12" class="mono" font-weight="bold" letter-spacing="1" fill="#F7F5EE">DEEP-ML</text>
+<text x="154" y="26.5" font-size="14" class="sans" font-weight="700" fill="#151A18">Practice log</text>
+<path d="M252 29l10 -10m-8 0h8v8" fill="none" stroke="#151A18" stroke-width="2.2"/>
+<rect x="2" y="2" width="270" height="38" fill="none" stroke="#F7F5EE" stroke-width="4.5"/>
+<rect x="2" y="2" width="270" height="38" fill="none" stroke="#151A18" stroke-width="2.5"/>
+</svg>

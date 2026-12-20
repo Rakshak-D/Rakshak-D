@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="196" viewBox="0 0 340 196" role="img" aria-labelledby="t">
+<title id="t">CORTEX: Ad budget allocation</title>
+<style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}
+.nudge{animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.nudge{animation:none}}</style>
+<rect x="8" y="8" width="326" height="182" fill="#151A18"/>
+<rect x="2" y="2" width="326" height="182" fill="#F7F5EE"/>
+<rect x="20" y="16" width="34" height="20" fill="#151A18"/>
+<text x="26" y="31" font-size="12" class="mono" font-weight="bold" fill="#F7F5EE">05</text>
+<text x="63" y="31" font-size="12" class="mono" font-weight="bold" letter-spacing="1" fill="#151A18">SELECTED WORK</text>
+<path d="M20 46H310" stroke="#151A18" stroke-width="1" opacity=".6"/>
+<text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#151A18">CORTEX</text>
+<text x="20" y="119" font-size="14" class="sans" fill="#151A18">Ad budget allocation</text>
+<g transform="translate(248,58)" fill="none" stroke="#151A18" stroke-width="3" stroke-linejoin="round"><path d="M0 54V29H12V54ZM21 54V10H33V54ZM42 54V20H54V54Z" fill="#CEF568"/><path d="M-4 2H58M-4 55H58"/></g>
+<path d="M20 148H310" stroke="#151A18" stroke-width="1" opacity=".5"/>
+<text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#151A18">SQL  /  OPTIMIZATION</text>
+<g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#151A18" stroke-width="2.2"/></g>
+<rect x="2" y="2" width="326" height="182" fill="none" stroke="#151A18" stroke-width="2.5"/>
+</svg>

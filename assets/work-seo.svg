@@ -2,7 +2,10 @@
 <title id="t">SEO-SENSEI: Evidence-first SEO checks</title>
 <style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}
 .nudge{animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
-@media (prefers-reduced-motion:reduce){.nudge{animation:none}}</style>
+.beam{animation:audit 5.8s ease-in-out infinite}.flag{animation:flag 5.8s ease-in-out infinite}
+@keyframes audit{0%,15%,71%,100%{opacity:0;transform:translateY(0)}24%{opacity:1;transform:translateY(0)}53%{opacity:1;transform:translateY(27px)}60%{opacity:0;transform:translateY(27px)}}
+@keyframes flag{0%,51%,84%,100%{transform:translateY(0)}58%,70%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.nudge,.lens,.hit,.beam,.flag,.check,.hand{animation:none}}</style>
 <rect x="8" y="8" width="326" height="182" fill="#151A18"/>
 <rect x="2" y="2" width="326" height="182" fill="#CEF568"/>
 <rect x="20" y="16" width="34" height="20" fill="#151A18"/>
@@ -13,7 +16,7 @@
 <path d="M20 46H310" stroke="#151A18" stroke-width="1" opacity=".6"/>
 <text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#151A18">SEO-SENSEI</text>
 <text x="20" y="119" font-size="14" class="sans" fill="#151A18">Evidence-first SEO checks</text>
-<g transform="translate(236,54)" stroke="#151A18" fill="none" stroke-width="3"><rect x="1" y="5" width="58" height="48" rx="3" fill="#F7F5EE"/><path d="M1 18H59M10 28h14M10 36h26M10 44h17"/><path d="M42 0v19M33 9h18" stroke="#EF4A2D" stroke-width="5"/><circle cx="52" cy="50" r="13" fill="#CEF568"/><path d="M62 60l13 13" stroke-width="5"/></g>
+<g transform="translate(236,54)" stroke="#151A18" fill="none" stroke-width="3"><rect x="1" y="5" width="58" height="48" rx="3" fill="#F7F5EE"/><path d="M1 18H59M10 28h14M10 36h26M10 44h17"/><path class="beam" d="M4 21H56" stroke="#EF4A2D" stroke-width="3" opacity="0"/><path class="flag" d="M42 0v19M33 9h18" stroke="#EF4A2D" stroke-width="5"/><circle cx="52" cy="50" r="13" fill="#CEF568"/><path d="M62 60l13 13" stroke-width="5"/></g>
 <path d="M20 148H310" stroke="#151A18" stroke-width="1" opacity=".5"/>
 <text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#151A18">FASTAPI  /  ANALYSIS</text>
 <g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#151A18" stroke-width="2.2"/></g>

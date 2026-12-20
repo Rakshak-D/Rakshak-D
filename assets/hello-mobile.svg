@@ -12,8 +12,8 @@
 </style>
 <rect width="560" height="520" fill="#F7F5EE"/>
 <rect x="28" y="22" width="60" height="35" fill="#151A18"/>
-<text x="39" y="45" font-size="16" class="mono" font-weight="bold" fill="#F7F5EE">R/D</text>
-<text x="104" y="45" font-size="14" letter-spacing="1.9" class="mono" fill="#151A18">AI / ML + SOFTWARE</text>
+<text x="39" y="45" font-size="20" class="mono" font-weight="bold" fill="#F7F5EE">R/D</text>
+<text x="104" y="45" font-size="20" letter-spacing="1.9" class="mono" fill="#151A18">AI / ML + SOFTWARE</text>
 <path d="M28 70H532" stroke="#151A18" stroke-width="1.5"/>
 <text x="31" y="112" font-size="19" letter-spacing="3" class="mono" fill="#EF4A2D">HEY THERE. I'M</text>
 <text x="26" y="198" font-size="92" letter-spacing="-5" class="heavy" fill="#151A18">RAKSHAK</text>
@@ -21,12 +21,12 @@
 <path d="M150 232V288" stroke="#151A18" stroke-width="3"/>
 <text x="168" y="257" font-size="25" class="heavy" fill="#151A18">AI, software,</text>
 <text x="168" y="285" font-size="25" class="heavy" fill="#151A18">and side quests.</text>
-<text x="31" y="364" font-size="15" letter-spacing=".6" class="mono" fill="#151A18">IDEAS,</text>
-<text x="31" y="386" font-size="15" letter-spacing=".6" class="mono" fill="#151A18">EXPERIMENTS &amp;</text>
-<text x="31" y="408" font-size="15" letter-spacing=".6" class="mono" fill="#151A18">A FEW REWRITES</text>
+<text x="31" y="364" font-size="20" letter-spacing=".6" class="mono" fill="#151A18">IDEAS,</text>
+<text x="31" y="386" font-size="20" letter-spacing=".6" class="mono" fill="#151A18">EXPERIMENTS &amp;</text>
+<text x="31" y="408" font-size="20" letter-spacing=".6" class="mono" fill="#151A18">A FEW REWRITES</text>
 <path d="M31 432H150" stroke="#151A18" stroke-width="1.5"/>
-<text x="31" y="454" font-size="13" letter-spacing="1" class="mono" fill="#151A18">HASSAN, INDIA</text>
-<text x="31" y="474" font-size="13" letter-spacing="1" class="mono" fill="#151A18">GRADUATING 2027</text>
+<text x="31" y="454" font-size="20" letter-spacing="1" class="mono" fill="#151A18">HASSAN, INDIA</text>
+<text x="31" y="479" font-size="20" letter-spacing="1" class="mono" fill="#151A18">GRADUATING 2027</text>
 <g transform="translate(405 396) scale(.61) translate(-925 -216)">
 <path d="M791 110L1065 73L1105 332L835 357Z" fill="#EF4A2D"/>
 <circle cx="925" cy="216" r="138" fill="#151A18"/>

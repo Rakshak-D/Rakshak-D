@@ -2,7 +2,10 @@
 <title id="t">RAG-PDF: Text + image retrieval</title>
 <style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}
 .nudge{animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
-@media (prefers-reduced-motion:reduce){.nudge{animation:none}}</style>
+.lens{animation:seek 6.4s ease-in-out infinite}.hit{animation:find 6.4s ease-in-out infinite}
+@keyframes seek{0%,25%,89%,100%{transform:translate(0,0)}40%{transform:translate(2px,-31px)}51%{transform:translate(14px,-33px)}63%,73%{transform:translate(11px,-23px)}}
+@keyframes find{0%,50%,94%,100%{opacity:0}60%,85%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nudge,.lens,.hit,.beam,.flag,.check,.hand{animation:none}}</style>
 <rect x="8" y="8" width="326" height="182" fill="#151A18"/>
 <rect x="2" y="2" width="326" height="182" fill="#F7F5EE"/>
 <rect x="20" y="16" width="34" height="20" fill="#151A18"/>
@@ -11,7 +14,7 @@
 <path d="M20 46H310" stroke="#151A18" stroke-width="1" opacity=".6"/>
 <text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#151A18">RAG-PDF</text>
 <text x="20" y="119" font-size="14" class="sans" fill="#151A18">Text + image retrieval</text>
-<g transform="translate(248,58)" fill="none" stroke="#151A18" stroke-width="3" stroke-linejoin="round"><path d="M0 10l38 -7l10 50l-38 7Z" fill="#F7F5EE"/><path d="M10 19l19 -4M13 29l21 -4M15 39l12 -2"/><circle cx="15" cy="52" r="13" fill="#CEF568"/><path d="M24 62l12 14" stroke-width="5"/></g>
+<g transform="translate(248,58)" fill="none" stroke="#151A18" stroke-width="3" stroke-linejoin="round"><path d="M0 10l38 -7l10 50l-38 7Z" fill="#F7F5EE"/><path class="hit" d="M10 30L37 25" stroke="#b3e238" stroke-width="10"/><path d="M10 19l19 -4M13 29l21 -4M15 39l12 -2"/><g class="lens"><circle cx="15" cy="52" r="13" fill="#CEF568" fill-opacity=".65"/><path d="M24 62l12 14" stroke-width="5"/></g></g>
 <path d="M20 148H310" stroke="#151A18" stroke-width="1" opacity=".5"/>
 <text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#151A18">PYTHON  /  RETRIEVAL</text>
 <g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#151A18" stroke-width="2.2"/></g>

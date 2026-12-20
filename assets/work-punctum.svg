@@ -2,18 +2,19 @@
 <title id="t">PUNCTUM: GitHub activity on Android</title>
 <style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}
 .nudge{animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
-@media (prefers-reduced-motion:reduce){.nudge{animation:none}}</style>
-<rect x="8" y="8" width="326" height="182" fill="#151A18"/>
-<rect x="2" y="2" width="326" height="182" fill="#F7F5EE"/>
-<rect x="20" y="16" width="34" height="20" fill="#151A18"/>
-<text x="26" y="31" font-size="12" class="mono" font-weight="bold" fill="#F7F5EE">06</text>
-<text x="63" y="31" font-size="12" class="mono" font-weight="bold" letter-spacing="1" fill="#151A18">SELECTED WORK</text>
-<path d="M20 46H310" stroke="#151A18" stroke-width="1" opacity=".6"/>
-<text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#151A18">PUNCTUM</text>
-<text x="20" y="119" font-size="14" class="sans" fill="#151A18">GitHub activity on Android</text>
-<g transform="translate(248,58)" fill="none" stroke="#151A18" stroke-width="3" stroke-linejoin="round"><rect x="2" y="2" width="48" height="60" rx="5" fill="#CEF568"/><path d="M10 12H42M10 52H42"/><path stroke-width="7" stroke-linecap="round" d="M14 24h0M26 24h0M38 32h0M26 40h0M14 40h0"/></g>
-<path d="M20 148H310" stroke="#151A18" stroke-width="1" opacity=".5"/>
-<text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#151A18">KOTLIN  /  ANDROID</text>
-<g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#151A18" stroke-width="2.2"/></g>
-<rect x="2" y="2" width="326" height="182" fill="none" stroke="#151A18" stroke-width="2.5"/>
+.scan{animation:read 4.8s ease-in-out infinite}@keyframes read{0%,30%,100%{transform:translateY(0)}45%,55%{transform:translateY(14px)}70%,85%{transform:translateY(28px)}}
+@media (prefers-reduced-motion:reduce){.nudge,.letter,.a,.b,.scan{animation:none}}</style>
+<rect x="8" y="8" width="326" height="182" fill="#321F1B"/>
+<rect x="2" y="2" width="326" height="182" fill="#FFAA76"/>
+<rect x="20" y="16" width="34" height="20" fill="#321F1B"/>
+<text x="26" y="31" font-size="12" class="mono" font-weight="bold" fill="#FFAA76">06</text>
+<text x="63" y="31" font-size="12" class="mono" font-weight="bold" letter-spacing="1" fill="#321F1B">SELECTED WORK</text>
+<path d="M20 46H310" stroke="#321F1B" stroke-width="1" opacity=".6"/>
+<text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#321F1B">PUNCTUM</text>
+<text x="20" y="119" font-size="14" class="sans" fill="#321F1B">GitHub activity on Android</text>
+<g transform="translate(248,58)" fill="none" stroke="#321F1B" stroke-width="3" stroke-linejoin="round"><path d="M5 -2L12 3L19 -2L27 3L35 -2L42 3L49 -2V65L42 60L35 65L27 60L19 65L12 60L5 65Z" fill="#fff3d5"/><path stroke-linecap="round" stroke-width="6" d="M16 17h0M27 17h0M38 31h0M16 45h0M38 45h0"/><rect class="scan" x="-1" y="10" width="56" height="14" rx="2" stroke="#a6381f" fill="#ea5524" fill-opacity=".22" stroke-width="2.5"/></g>
+<path d="M20 148H310" stroke="#321F1B" stroke-width="1" opacity=".5"/>
+<text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#321F1B">KOTLIN  /  ANDROID</text>
+<g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#321F1B" stroke-width="2.2"/></g>
+<rect x="2" y="2" width="326" height="182" fill="none" stroke="#321F1B" stroke-width="2.5"/>
 </svg>

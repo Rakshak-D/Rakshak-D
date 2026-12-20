@@ -13,7 +13,10 @@
 
 **Rakshak D** · B.E. Artificial Intelligence & Machine Learning · Malnad College of Engineering, Hassan · **Graduating 2027**.
 
-I build with **retrieval, local models, and automation**. I like testing what works and making software enjoyable to use.
+I build **retrieval systems, AI agents, and Android tools**. I like making it easy to check an answer, whether that means highlighting a passage in a PDF or showing which line of a letter convinced an elf to pick a gift.
+
+**3rd place · [AI Sprouts Winter Hackathon](https://devpost.com/software/north-pole-7928tg)**  
+In [North Pole](https://github.com/Rakshak-D/NORTH-POLE), three AI elves debate what to give someone on a budget. You can [play the debate](https://north-pole-gift-foundry.vercel.app/) and turn the result into a printable game.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/now-mobile.svg" />
@@ -31,6 +34,16 @@ I build with **retrieval, local models, and automation**. I like testing what wo
   <a href="https://github.com/Rakshak-D/SEO-Sensei"><img src="assets/work-seo.svg" width="262" alt="SEO-Sensei: deterministic SEO checks with optional AI" /></a>
   <a href="https://github.com/Rakshak-D/AURA"><img src="assets/work-aura.svg" width="262" alt="AURA: self-hosted tasks, reminders and local AI" /></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Rakshak-D/NORTH-POLE"><img src="assets/work-north-pole.svg" width="262" alt="North Pole — a gift debate between three AI elves, built with TypeScript and Next.js" /></a>
+  <a href="https://github.com/Rakshak-D/CORTEX"><img src="assets/work-cortex.svg" width="262" alt="CORTEX — ad budget allocation with SQL and constrained optimization" /></a>
+  <a href="https://github.com/Rakshak-D/Punctum"><img src="assets/work-punctum.svg" width="262" alt="Punctum — a Kotlin home-screen widget for GitHub activity on Android" /></a>
+</p>
+
+**[CORTEX](https://github.com/Rakshak-D/CORTEX)** · Ranked **1,411th** in [HackerRank Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-december26) in December 2026. The system recommends ad budgets under contract limits and checks the numbers independently.
+
+**[Punctum](https://github.com/Rakshak-D/Punctum/releases/latest)** · An Android widget that turns GitHub commits into a strip of punched paper. Each hole marks a three-hour window of activity.
 
 **[More projects →](https://github.com/Rakshak-D?tab=repositories)**
 

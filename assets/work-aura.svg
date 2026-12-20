@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="196" viewBox="0 0 340 196" role="img" aria-labelledby="t">
-<title id="t">AURA: Tasks + reminders</title>
+<title id="t">AURA: Tasks + reminders (retired)</title>
 <style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',Courier,monospace}
 .nudge{animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
-@media (prefers-reduced-motion:reduce){.nudge{animation:none}}</style>
+.check{stroke-dasharray:24;animation:check 7s ease-in-out infinite}.hand{transform-origin:59px 7px;animation:tick 7s ease-in-out infinite}
+@keyframes check{0%,24%,100%{stroke-dashoffset:0}33%,51%{stroke-dashoffset:24}62%,88%{stroke-dashoffset:0;stroke:#CEF568}}
+@keyframes tick{0%,33%{transform:rotate(0)}51%,100%{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.nudge,.lens,.hit,.beam,.flag,.check,.hand{animation:none}}</style>
 <rect x="8" y="8" width="326" height="182" fill="#EF4A2D"/>
 <rect x="2" y="2" width="326" height="182" fill="#151A18"/>
 <rect x="20" y="16" width="34" height="20" fill="#F7F5EE"/>
@@ -10,8 +13,8 @@
 <text x="63" y="31" font-size="12" class="mono" font-weight="bold" letter-spacing="1" fill="#F7F5EE">SELECTED WORK</text>
 <path d="M20 46H310" stroke="#F7F5EE" stroke-width="1" opacity=".6"/>
 <text x="20" y="92" font-size="34" font-weight="900" class="sans" letter-spacing="-1.5" fill="#F7F5EE">AURA</text>
-<text x="20" y="119" font-size="14" class="sans" fill="#F7F5EE">Tasks + reminders</text>
-<g transform="translate(246,56)" stroke="#F7F5EE" fill="none" stroke-width="2.8"><rect x="-4" y="7" width="65" height="61" rx="8" fill="#151A18"/><path d="M11 25l5 5l9 -12M11 47l5 5l9 -12M33 24h18M33 46h18"/><circle cx="59" cy="7" r="11" fill="#EF4A2D" stroke="#151A18"/><path d="M59 -1v8l5 4" stroke="#F7F5EE" stroke-width="2.5"/></g>
+<text x="20" y="119" font-size="14" class="sans" fill="#F7F5EE">Tasks + reminders · archived</text>
+<g transform="translate(246,56)" stroke="#F7F5EE" fill="none" stroke-width="2.8"><rect x="-4" y="7" width="65" height="61" rx="8" fill="#151A18"/><path d="M11 25l5 5l9 -12M33 24h18M33 46h18"/><path class="check" d="M11 47l5 5l9 -12"/><circle cx="59" cy="7" r="11" fill="#EF4A2D" stroke="#151A18"/><path class="hand" d="M59 -1v8l5 4" stroke="#F7F5EE" stroke-width="2.5"/></g>
 <path d="M20 148H310" stroke="#F7F5EE" stroke-width="1" opacity=".5"/>
 <text x="20" y="168" font-size="12" class="mono" letter-spacing=".5" font-weight="bold" fill="#F7F5EE">FASTAPI  /  OPTIONAL AI</text>
 <g class="nudge"><path d="M284 160h22m-8 -8l8 8l-8 8" fill="none" stroke="#F7F5EE" stroke-width="2.2"/></g>

@@ -35,9 +35,9 @@ I build **retrieval systems, AI agents, and Android tools**. I like showing the 
   <a href="https://github.com/Rakshak-D/Punctum"><img src="https://raw.githubusercontent.com/Rakshak-D/Rakshak-D/e026bf7029c1c6ef84d23a4b412957e8b056e9a8/assets/work-punctum.svg" width="262" alt="Punctum — a Kotlin home-screen widget for GitHub activity on Android" /></a>
 </p>
 
-**2nd** · HackAbhigna · [SEO-Sensei](https://github.com/Rakshak-D/SEO-Sensei)  
+**2nd** · HackAbhigna Hackathon · [SEO-Sensei](https://github.com/Rakshak-D/SEO-Sensei)  
 **3rd** · [AI Sprouts Winter Hackathon](https://devpost.com/software/north-pole-7928tg) · [North Pole](https://github.com/Rakshak-D/NORTH-POLE)  
-**1,411 of 4,459** · [HackerRank Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-december26) · [CORTEX](https://github.com/Rakshak-D/CORTEX)
+**1,411 of 4,459** · [Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-december26 "HackerRank Orchestrate 2026") · [CORTEX](https://github.com/Rakshak-D/CORTEX)
 
 [Play North Pole](https://north-pole-gift-foundry.vercel.app/) · [Get Punctum](https://github.com/Rakshak-D/Punctum/releases/latest) · [More →](https://github.com/Rakshak-D?tab=repositories)
 

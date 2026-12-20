@@ -1,99 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="680" viewBox="0 0 420 680" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="824" viewBox="0 0 420 824" role="img" aria-labelledby="title desc">
 <title id="title">Toolbox for narrow screens</title>
 <desc id="desc">Languages; AI and LLMs; retrieval and data; apps and tooling. Same technologies as the desktop toolbox.</desc>
-<rect width="420" height="680" fill="#F7F5EE"/>
-<rect x="1.5" y="1.5" width="417" height="677" fill="none" stroke="#151A18" stroke-width="3"/>
+<rect width="420" height="824" fill="#F7F5EE"/>
+<rect x="1.5" y="1.5" width="417" height="821" fill="none" stroke="#151A18" stroke-width="3"/>
 <rect x="17" y="18" width="110" height="28" fill="#151A18"/>
-<text x="27" y="38" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#F7F5EE" >TOOLBOX</text>
-<text x="146" y="38" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="12" font-weight="bold" fill="#151A18" >FOUR LAYERS</text>
+<text x="27" y="38" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="17" font-weight="bold" fill="#F7F5EE" >TOOLBOX</text>
+<text x="146" y="38" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="17" font-weight="bold" fill="#151A18" >FOUR LAYERS</text>
 <path d="M18 62H402" stroke="#151A18" stroke-width="2"/>
-<text x="20" y="96" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#EF4A2D" >01</text>
-<text x="53" y="96" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >LANGUAGES</text>
-<rect x="22" y="117" width="74" height="32" fill="#151A18"/>
-<rect x="19" y="114" width="74" height="32" fill="#CEF568" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="135" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Python</text>
-<rect x="104" y="117" width="106" height="32" fill="#151A18"/>
-<rect x="101" y="114" width="106" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="110" y="135" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >JavaScript</text>
-<rect x="218" y="117" width="106" height="32" fill="#151A18"/>
-<rect x="215" y="114" width="106" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="224" y="135" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >TypeScript</text>
-<rect x="332" y="117" width="53" height="32" fill="#151A18"/>
-<rect x="329" y="114" width="53" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="338" y="135" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >C++</text>
-<rect x="22" y="158" width="53" height="32" fill="#151A18"/>
-<rect x="19" y="155" width="53" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="176" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >SQL</text>
-<path d="M19 205H401" stroke="#151A18" stroke-width="1" stroke-dasharray="1 7"/>
-<text x="20" y="238" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#EF4A2D" >02</text>
-<text x="53" y="238" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >AI &amp; LLMS</text>
-<rect x="22" y="259" width="82" height="32" fill="#151A18"/>
-<rect x="19" y="256" width="82" height="32" fill="#CEF568" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="277" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >PyTorch</text>
-<rect x="112" y="259" width="123" height="32" fill="#151A18"/>
-<rect x="109" y="256" width="123" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="118" y="277" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Hugging Face</text>
-<rect x="243" y="259" width="98" height="32" fill="#151A18"/>
-<rect x="240" y="256" width="98" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="249" y="277" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >LangChain</text>
-<rect x="22" y="300" width="74" height="32" fill="#151A18"/>
-<rect x="19" y="297" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="318" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Ollama</text>
-<rect x="104" y="300" width="90" height="32" fill="#151A18"/>
-<rect x="101" y="297" width="90" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="110" y="318" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >OpenCLIP</text>
-<rect x="202" y="300" width="123" height="32" fill="#151A18"/>
-<rect x="199" y="297" width="123" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="208" y="318" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >scikit-learn</text>
-<path d="M19 347H401" stroke="#151A18" stroke-width="1" stroke-dasharray="1 7"/>
-<text x="20" y="380" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#EF4A2D" >03</text>
-<text x="53" y="380" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >RETRIEVAL &amp; DATA</text>
-<rect x="22" y="401" width="90" height="32" fill="#151A18"/>
-<rect x="19" y="398" width="90" height="32" fill="#CEF568" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="419" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >ChromaDB</text>
-<rect x="120" y="401" width="66" height="32" fill="#151A18"/>
-<rect x="117" y="398" width="66" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="126" y="419" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >FAISS</text>
-<rect x="194" y="401" width="82" height="32" fill="#151A18"/>
-<rect x="191" y="398" width="82" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="200" y="419" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >PyMuPDF</text>
-<rect x="284" y="401" width="74" height="32" fill="#151A18"/>
-<rect x="281" y="398" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="290" y="419" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >SQLite</text>
-<rect x="22" y="442" width="66" height="32" fill="#151A18"/>
-<rect x="19" y="439" width="66" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="460" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >NumPy</text>
-<rect x="96" y="442" width="74" height="32" fill="#151A18"/>
-<rect x="93" y="439" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="102" y="460" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Pandas</text>
-<path d="M19 489H401" stroke="#151A18" stroke-width="1" stroke-dasharray="1 7"/>
-<text x="20" y="522" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#EF4A2D" >04</text>
-<text x="53" y="522" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >APPS &amp; TOOLING</text>
-<rect x="22" y="543" width="82" height="32" fill="#151A18"/>
-<rect x="19" y="540" width="82" height="32" fill="#CEF568" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="561" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >FastAPI</text>
-<rect x="112" y="543" width="74" height="32" fill="#151A18"/>
-<rect x="109" y="540" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="118" y="561" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Django</text>
-<rect x="194" y="543" width="66" height="32" fill="#151A18"/>
-<rect x="191" y="540" width="66" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="200" y="561" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >React</text>
-<rect x="268" y="543" width="74" height="32" fill="#151A18"/>
-<rect x="265" y="540" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="274" y="561" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Docker</text>
-<rect x="350" y="543" width="53" height="32" fill="#151A18"/>
-<rect x="347" y="540" width="53" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="356" y="561" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >Git</text>
-<rect x="22" y="584" width="74" height="32" fill="#151A18"/>
-<rect x="19" y="581" width="74" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="28" y="602" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >pytest</text>
-<rect x="104" y="584" width="139" height="32" fill="#151A18"/>
-<rect x="101" y="581" width="139" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="110" y="602" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >GitHub Actions</text>
-<rect x="251" y="584" width="53" height="32" fill="#151A18"/>
-<rect x="248" y="581" width="53" height="32" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/>
-<text x="257" y="602" font-family="Courier New,DejaVu Sans Mono,monospace" font-size="13" font-weight="bold" fill="#151A18" >n8n</text>
-<rect x="0" y="660" width="420" height="20" fill="#151A18"/>
-<rect x="0" y="660" width="120" height="20" fill="#CEF568"/>
-<rect x="123" y="660" width="30" height="20" fill="#EF4A2D"/>
+<g font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#151A18">
+<text x="19" y="97"><tspan fill="#ac321d">01</tspan>  LANGUAGES</text>
+<g transform="translate(19 112)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#CEF568" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Python</text></g>
+<g transform="translate(118 112)"><rect x="3" y="3" width="131" height="36"/><rect width="131" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">JavaScript</text></g>
+<g transform="translate(19 160)"><rect x="3" y="3" width="131" height="36"/><rect width="131" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">TypeScript</text></g>
+<g transform="translate(162 160)"><rect x="3" y="3" width="54" height="36"/><rect width="54" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">C++</text></g>
+<g transform="translate(228 160)"><rect x="3" y="3" width="54" height="36"/><rect width="54" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">SQL</text></g>
+</g>
+<path d="M18 213H402" stroke="#151A18" stroke-dasharray="2 5"/>
+<g font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#151A18">
+<text x="19" y="253"><tspan fill="#ac321d">02</tspan>  AI &amp; LLMs</text>
+<g transform="translate(19 268)"><rect x="3" y="3" width="98" height="36"/><rect width="98" height="36" fill="#CEF568" stroke="#151A18" stroke-width="2"/><text x="10" y="24">PyTorch</text></g>
+<g transform="translate(129 268)"><rect x="3" y="3" width="153" height="36"/><rect width="153" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Hugging Face</text></g>
+<g transform="translate(19 316)"><rect x="3" y="3" width="120" height="36"/><rect width="120" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">LangChain</text></g>
+<g transform="translate(151 316)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Ollama</text></g>
+<g transform="translate(19 364)"><rect x="3" y="3" width="109" height="36"/><rect width="109" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">OpenCLIP</text></g>
+<g transform="translate(140 364)"><rect x="3" y="3" width="153" height="36"/><rect width="153" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">scikit-learn</text></g>
+</g>
+<path d="M18 417H402" stroke="#151A18" stroke-dasharray="2 5"/>
+<g font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#151A18">
+<text x="19" y="457"><tspan fill="#ac321d">03</tspan>  RETRIEVAL &amp; DATA</text>
+<g transform="translate(19 472)"><rect x="3" y="3" width="109" height="36"/><rect width="109" height="36" fill="#CEF568" stroke="#151A18" stroke-width="2"/><text x="10" y="24">ChromaDB</text></g>
+<g transform="translate(140 472)"><rect x="3" y="3" width="76" height="36"/><rect width="76" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">FAISS</text></g>
+<g transform="translate(228 472)"><rect x="3" y="3" width="98" height="36"/><rect width="98" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">PyMuPDF</text></g>
+<g transform="translate(19 520)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">SQLite</text></g>
+<g transform="translate(118 520)"><rect x="3" y="3" width="76" height="36"/><rect width="76" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">NumPy</text></g>
+<g transform="translate(206 520)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Pandas</text></g>
+</g>
+<path d="M18 573H402" stroke="#151A18" stroke-dasharray="2 5"/>
+<g font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#151A18">
+<text x="19" y="613"><tspan fill="#ac321d">04</tspan>  APPS &amp; TOOLING</text>
+<g transform="translate(19 628)"><rect x="3" y="3" width="98" height="36"/><rect width="98" height="36" fill="#CEF568" stroke="#151A18" stroke-width="2"/><text x="10" y="24">FastAPI</text></g>
+<g transform="translate(129 628)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Django</text></g>
+<g transform="translate(228 628)"><rect x="3" y="3" width="76" height="36"/><rect width="76" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">React</text></g>
+<g transform="translate(19 676)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Docker</text></g>
+<g transform="translate(118 676)"><rect x="3" y="3" width="54" height="36"/><rect width="54" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">Git</text></g>
+<g transform="translate(184 676)"><rect x="3" y="3" width="87" height="36"/><rect width="87" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">pytest</text></g>
+<g transform="translate(19 724)"><rect x="3" y="3" width="175" height="36"/><rect width="175" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">GitHub Actions</text></g>
+<g transform="translate(206 724)"><rect x="3" y="3" width="54" height="36"/><rect width="54" height="36" fill="#F7F5EE" stroke="#151A18" stroke-width="2"/><text x="10" y="24">n8n</text></g>
+</g>
+<rect x="0" y="804" width="420" height="20" fill="#151A18"/>
+<rect x="0" y="804" width="120" height="20" fill="#CEF568"/>
+<rect x="123" y="804" width="30" height="20" fill="#EF4A2D"/>
 </svg>

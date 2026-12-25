@@ -60,6 +60,8 @@ I build **retrieval systems, AI agents, and Android tools**. I like showing the 
 
 ## Elsewhere
 
+<p align="center"><a href="https://rakshak.is-a.dev/" title="Personal portfolio">Portfolio · rakshak.is-a.dev</a></p>
+
 <p align="center">
   <a href="https://rakshak-d.github.io/deep-ml/" title="Interactive Deep-ML practice log"><img src="assets/contact-deep-ml.svg" width="262" alt="Deep-ML — interactive practice log" /></a>
   <a href="https://www.linkedin.com/in/rakshak-d/" title="LinkedIn profile"><img src="assets/contact-linkedin.svg" width="262" alt="LinkedIn — rakshak-d" /></a>
